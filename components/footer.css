@@ -1,0 +1,40 @@
+.footer {
+  border-top: 1px solid #939393;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+}
+
+.nav__list {
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.nav__item {
+  flex: 1;
+  list-style: none;
+}
+
+.nav__link {
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 15px 0;
+  background-color: #F5F6F8;
+}
+
+.nav__link:hover {
+  background-color: #e5e5e5;
+}
+
+.nav__link--active {
+  background-color: #939393;
+}
+
+.nav__img {
+  width: 28px;
+  height: 28px;
+}
