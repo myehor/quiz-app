@@ -37,3 +37,51 @@
   width: 24px;
   height: 24px;
 }
+
+.settings__mode {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.settings__switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 26px;
+}
+
+.settings__input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.settings__slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #ccc;
+  border-radius: 26px;
+  transition: 0.3s;
+}
+
+.settings__slider::before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.settings__input:checked + .settings__slider {
+  background-color: #777;
+}
+
+.settings__input:checked + .settings__slider::before {
+  transform: translateX(24px);
+}
