@@ -12,3 +12,10 @@ body {
   color: #939393;
   scroll-behavior: smooth;
 }
+
+.app {
+  width: 100%;
+  max-width: 599px;
+  margin-inline: auto;
+  min-height: 100vh;
+}

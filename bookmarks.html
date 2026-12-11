@@ -7,91 +7,14 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header class="header">
-    <h1 class="header__title">Quiz App</h1>
-  </header>
+  <div class="app">
+    <header class="header">
+      <h1 class="header__title">Quiz App</h1>
+    </header>
 
-  <main class="main">
-    <div class="container">
-      <article class="card card--tokyo">
-        <button class="card__bookmark" type="button">
-          <img
-            class="card__bookmark-img"
-            src="./assets/icons/bookmark-black.png"
-            alt="Bookmark"
-          />
-        </button>
-        <div class="card__header">
-          <h2 class="card__text">What is the capital of Japan?</h2>
-          <p class="card__answer" hidden>
-            Tokyo
-          </p>
-        </div>
-
-        <div class="card__footer">
-          <button class="card__button" type="button">Show Answer</button>
-
-          <div class="card__tags">
-            <span class="card__tag">Asia</span>
-            <span class="card__tag">Japan</span>
-            <span class="card__tag">Easy</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card card--ottawa">
-        <button class="card__bookmark" type="button">
-          <img
-            class="card__bookmark-img"
-            src="./assets/icons/bookmark-black.png"
-            alt="Bookmark"
-          />
-        </button>
-        <div class="card__header">
-          <h2 class="card__text">What is the capital of Canada?</h2>
-          <p class="card__answer" hidden>
-            Ottawa
-          </p>
-        </div>
-
-        <div class="card__footer">
-          <button class="card__button" type="button">Show Answer</button>
-
-          <div class="card__tags">
-            <span class="card__tag">America</span>
-            <span class="card__tag">Canada</span>
-            <span class="card__tag">Medium</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card card--bern">
-        <button class="card__bookmark" type="button">
-          <img
-            class="card__bookmark-img"
-            src="./assets/icons/bookmark-black.png"
-            alt="Bookmark"
-          />
-        </button>
-        <div class="card__header">
-          <h2 class="card__text">What is the capital of Switzerland?</h2>
-          <p class="card__answer" hidden>
-            Bern
-          </p>
-        </div>
-
-        <div class="card__footer">
-          <button class="card__button" type="button">Show Answer</button>
-
-          <div class="card__tags">
-            <span class="card__tag">Europe</span>
-            <span class="card__tag">Switzerland</span>
-            <span class="card__tag">Medium</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card card--reykjavik">
+    <main class="main">
+      <div class="container">
+        <article class="card card--tokyo">
           <button class="card__bookmark" type="button">
             <img
               class="card__bookmark-img"
@@ -100,9 +23,61 @@
             />
           </button>
           <div class="card__header">
-            <h2 class="card__text">What is the capital of Iceland?</h2>
+            <h2 class="card__text">What is the capital of Japan?</h2>
             <p class="card__answer" hidden>
-              Reykjavik
+              Tokyo
+            </p>
+          </div>
+
+          <div class="card__footer">
+            <button class="card__button" type="button">Show Answer</button>
+
+            <div class="card__tags">
+              <span class="card__tag">Asia</span>
+              <span class="card__tag">Japan</span>
+              <span class="card__tag">Easy</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--ottawa">
+          <button class="card__bookmark" type="button">
+            <img
+              class="card__bookmark-img"
+              src="./assets/icons/bookmark-black.png"
+              alt="Bookmark"
+            />
+          </button>
+          <div class="card__header">
+            <h2 class="card__text">What is the capital of Canada?</h2>
+            <p class="card__answer" hidden>
+              Ottawa
+            </p>
+          </div>
+
+          <div class="card__footer">
+            <button class="card__button" type="button">Show Answer</button>
+
+            <div class="card__tags">
+              <span class="card__tag">America</span>
+              <span class="card__tag">Canada</span>
+              <span class="card__tag">Medium</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--bern">
+          <button class="card__bookmark" type="button">
+            <img
+              class="card__bookmark-img"
+              src="./assets/icons/bookmark-black.png"
+              alt="Bookmark"
+            />
+          </button>
+          <div class="card__header">
+            <h2 class="card__text">What is the capital of Switzerland?</h2>
+            <p class="card__answer" hidden>
+              Bern
             </p>
           </div>
 
@@ -111,42 +86,69 @@
 
             <div class="card__tags">
               <span class="card__tag">Europe</span>
-              <span class="card__tag">Iceland</span>
-              <span class="card__tag">Hard</span>
+              <span class="card__tag">Switzerland</span>
+              <span class="card__tag">Medium</span>
             </div>
           </div>
         </article>
-    </div>
-  </main>
 
-  <footer class="footer">
-      <nav class="nav">
-        <ul class="nav__list">
-          <li class="nav__item">
-            <a class="nav__link" href="./index.html">
-              <img class="nav__img" src="./assets/icons/house.png" alt="Home" />
-            </a>
-          </li>
-          <li class="nav__item">
-            <a class="nav__link nav__link--active" href="./bookmarks.html">
+        <article class="card card--reykjavik">
+            <button class="card__bookmark" type="button">
               <img
-                class="nav__img"
-                src="./assets/icons/bookmark.png"
-                alt="Bookmarks"
+                class="card__bookmark-img"
+                src="./assets/icons/bookmark-black.png"
+                alt="Bookmark"
               />
-            </a>
-          </li>
-          <li class="nav__item">
-            <a class="nav__link" href="./profile.html">
-              <img
-                class="nav__img"
-                src="./assets/icons/user.png"
-                alt="Profile"
-              />
-            </a>
-          </li>
-        </ul>
-      </nav>
+            </button>
+            <div class="card__header">
+              <h2 class="card__text">What is the capital of Iceland?</h2>
+              <p class="card__answer" hidden>
+                Reykjavik
+              </p>
+            </div>
+
+            <div class="card__footer">
+              <button class="card__button" type="button">Show Answer</button>
+
+              <div class="card__tags">
+                <span class="card__tag">Europe</span>
+                <span class="card__tag">Iceland</span>
+                <span class="card__tag">Hard</span>
+              </div>
+            </div>
+          </article>
+      </div>
+    </main>
+
+    <footer class="footer">
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a class="nav__link" href="./index.html">
+                <img class="nav__img" src="./assets/icons/house.png" alt="Home" />
+              </a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="./bookmarks.html">
+                <img
+                  class="nav__img"
+                  src="./assets/icons/bookmark.png"
+                  alt="Bookmarks"
+                />
+              </a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="./profile.html">
+                <img
+                  class="nav__img"
+                  src="./assets/icons/user.png"
+                  alt="Profile"
+                />
+              </a>
+            </li>
+          </ul>
+        </nav>
     </footer>
+  </div>
 </body>
 </html>
