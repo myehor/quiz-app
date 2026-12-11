@@ -1,6 +1,6 @@
 .footer {
-  border-top: 1px solid #939393;
-  width: min(100%, 599px);
+  border-top: 1px solid var(--color-secondary);
+  width: min(100%, var(--app-max-width));
   position: fixed;
   bottom: 0;
 }
@@ -23,7 +23,7 @@
   align-items: center;
   width: 100%;
   padding: 15px 0;
-  background-color: #F5F6F8;
+  background-color: var(--color-background);
 }
 
 .nav__link:hover {
@@ -31,7 +31,7 @@
 }
 
 .nav__link--active {
-  background-color: #939393;
+  background-color: var(--color-secondary);
 }
 
 .nav__img {
