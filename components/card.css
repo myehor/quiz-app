@@ -9,13 +9,13 @@
 
   padding: 30px 20px 20px;
   text-align: center;
-  border: 3px solid #939393;
+  border: 3px solid var(--color-secondary);
   width: 100%;
   height: 250px;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  color: white;
+  color: var(--color-white);
 }
 
 .card::before {
@@ -36,9 +36,9 @@
   height: 32px;
   font-size: 16px;
   font-weight: 500;
-  background-color: white;
+  background-color: var(--color-white);
   align-self: center;
-  border: 3px solid pink;
+  border: 3px solid var(--color-accent);
   transition: background-color 0.2s ease;
   cursor: pointer;
   border-radius: 4px;
@@ -79,10 +79,10 @@
 .card__tag {
   font-size: 14px;
   padding: 3px;
-  border: 1px solid #939393;
+  border: 1px solid var(--color-secondary);
   border-radius: 4px;
-  background-color: pink;
-  color: black;
+  background-color: var(--color-accent);
+  color: var(--color-black);
 }
 
 .card--berlin {

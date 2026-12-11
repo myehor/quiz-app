@@ -4,8 +4,8 @@
   top: 0;
   z-index: 10;
   padding: 20px;
-  border-bottom: 1px solid #939393;
-  background-color: #F5F6F8;
+  border-bottom: 1px solid var(--color-secondary);
+  background-color: var(--color-background);
 }
 
 .header__title {

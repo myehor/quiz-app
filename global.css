@@ -4,18 +4,27 @@
   box-sizing: border-box;
 }
 
+:root {
+  --color-background: #F5F6F8;
+  --color-secondary: #939393;
+  --color-white: white;
+  --color-black: black;
+  --color-accent: pink;
+  --app-max-width: 599px;
+}
+
 body {
   margin: 0;
   padding: 0;
   font-family: system-ui;
-  background-color: #F5F6F8;
-  color: #939393;
+  background-color: var(--color-background);
+  color: var(--color-secondary);
   scroll-behavior: smooth;
 }
 
 .app {
   width: 100%;
-  max-width: 599px;
+  max-width: var(--app-max-width);
   margin-inline: auto;
   min-height: 100vh;
 }
