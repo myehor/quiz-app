@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Quiz App</title>
     <link rel="stylesheet" href="./styles.css" />
-    <script src="./js/form.js" defer ></script>
+    <script src="./js/form.js" defer></script>
   </head>
   <body>
     <div class="app">
@@ -26,6 +26,9 @@
                 maxlength="150"
                 placeholder="What is the capital of ...?"
               ></textarea>
+              <span class="form__counter" data-js="counter"
+                >150/150 characters left</span
+              >
             </div>
 
             <div class="form__element">
@@ -38,10 +41,13 @@
                 maxlength="150"
                 placeholder="For example: Berlin"
               ></textarea>
+              <span class="form__counter" data-js="counter"
+                >150/150 characters left</span
+              >
             </div>
 
-            <div class="form__element">
-              <h2>Add some tags 📌</h2>
+            <div class="form__element form__element--tags">
+              <h2 class="form__title">Add some tags 📌</h2>
               <div class="form__tag">
                 <label for="continent">Continent:</label>
                 <select

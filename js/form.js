@@ -66,3 +66,17 @@ form.addEventListener("submit", (event) => {
 
   form.after(card);
 });
+
+function countRestCharacters(event) {
+  const maxInputLength = 150;
+
+  return maxInputLength - event.target.value.length;
+}
+
+form.addEventListener('input', (event) => {
+  if (event.target.matches('textarea')) {
+    const restCharacters = countRestCharacters(event);
+    const formCounter = event.target.closest('.form__element').querySelector('.form__counter');
+    formCounter.textContent = `${restCharacters}/150 characters left`;
+  }
+});
