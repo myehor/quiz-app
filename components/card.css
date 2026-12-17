@@ -83,6 +83,7 @@
   border-radius: 4px;
   background-color: var(--color-accent);
   color: var(--color-black);
+  text-transform: capitalize;
 }
 
 .card__answer {
