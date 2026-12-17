@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1 class="header__title">Quiz App</h1>
+      </header>
+
+      <main class="main">
+        <div class="container">
+          <form class="form">
+            <div class="form__element">
+              <label for="form__question">Your question:</label>
+              <textarea
+                class="form__textarea"
+                name="question"
+                id="form__question"
+                required
+                maxlength="150"
+                placeholder="What is the capital of ...?"
+              ></textarea>
+            </div>
+
+            <div class="form__element">
+              <label for="form__answer">Your answer:</label>
+              <textarea
+                class="form__textarea"
+                name="answer"
+                id="form__answer"
+                required
+                maxlength="150"
+                placeholder="For example: Berlin"
+              ></textarea>
+            </div>
+
+            <div class="form__element">
+              <h2>Add some tags 📌</h2>
+              <div class="form__tag">
+                <label for="continent">Continent:</label>
+                <select
+                  class="form__select"
+                  id="continent"
+                  name="continent"
+                  required
+                >
+                  <option value="" disabled selected>Select a continent</option>
+                  <option value="europe">Europe</option>
+                  <option value="asia">Asia</option>
+                  <option value="africa">Africa</option>
+                  <option value="north-america">North America</option>
+                  <option value="south-america">South America</option>
+                  <option value="oceania">Oceania</option>
+                </select>
+              </div>
+              <div class="form__tag">
+                <label for="country">Country:</label>
+                <input
+                  class="form__input"
+                  type="text"
+                  id="country"
+                  name="country"
+                  placeholder="Enter country"
+                  required
+                />
+              </div>
+              <div class="form__tag">
+                <fieldset class="form__difficulty">
+                  <legend>Difficulty level:</legend>
+
+                  <label>
+                    <input
+                      type="radio"
+                      name="difficulty"
+                      value="Easy"
+                      required
+                    />
+                    Easy
+                  </label>
+
+                  <label>
+                    <input type="radio" name="difficulty" value="Medium" />
+                    Medium
+                  </label>
+
+                  <label>
+                    <input type="radio" name="difficulty" value="Hard" />
+                    Hard
+                  </label>
+                </fieldset>
+              </div>
+            </div>
+
+            <button class="form__button" type="submit">Submit</button>
+          </form>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a class="nav__link" href="./index.html">
+                <img
+                  class="nav__img"
+                  src="./assets/icons/house.png"
+                  alt="Home"
+                />
+              </a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="./bookmarks.html">
+                <img
+                  class="nav__img"
+                  src="./assets/icons/bookmark.png"
+                  alt="Bookmarks"
+                />
+              </a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="./form.html">
+                <img
+                  class="nav__img"
+                  src="./assets/icons/circle-plus.png"
+                  alt="Form"
+                />
+              </a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="./profile.html">
+                <img
+                  class="nav__img"
+                  src="./assets/icons/user.png"
+                  alt="Profile"
+                />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>
