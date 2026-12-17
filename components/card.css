@@ -85,6 +85,14 @@
   color: var(--color-black);
 }
 
+.card__answer {
+  margin: 0;
+  padding: 0;
+  font-size: 26px;
+  font-weight: bold;
+  color: greenyellow;
+}
+
 .card--berlin {
   background-image: url(../assets/images/berlin.jpg);
 }
